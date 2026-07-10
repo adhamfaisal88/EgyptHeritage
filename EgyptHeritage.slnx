@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="EgyptHeritage.Api/EgyptHeritage.Api.csproj" />
+  <Project Path="EgyptHeritage.Application/EgyptHeritage.Application.csproj" />
+  <Project Path="EgyptHeritage.Domain/EgyptHeritage.Domain.csproj" />
+  <Project Path="EgyptHeritage.Identity/EgyptHeritage.Identity.csproj" />
+  <Project Path="EgyptHeritage.Infrastructure/EgyptHeritage.Infrastructure.csproj" />
+</Solution>
